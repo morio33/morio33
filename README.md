@@ -73,7 +73,6 @@ I am interested in developing practical automation solutions for:
 
 ## 🤝 Let's Connect
 
-- **LinkedIn:** Add your LinkedIn profile URL.
 - **Email:** Available through LinkedIn for professional enquiries.
 - **Location:** Buea, Cameroon.
 
